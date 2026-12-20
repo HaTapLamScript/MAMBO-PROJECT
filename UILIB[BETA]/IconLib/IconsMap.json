@@ -1,0 +1,2559 @@
+{
+  "meta": {
+    "size": [
+      1024,
+      512
+    ],
+    "grid": [
+      16,
+      8
+    ],
+    "cell_size": 64,
+    "padding_safe": 10,
+    "monochrome_tintable": true,
+    "total_icons": 128
+  },
+  "icons": {
+    "search": {
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "find",
+        "magnifier"
+      ]
+    },
+    "grid": {
+      "x": 64,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "layout_grid",
+        "tiles"
+      ]
+    },
+    "sliders": {
+      "x": 128,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "controls",
+        "tuning"
+      ]
+    },
+    "minimize_win": {
+      "x": 192,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "collapse",
+        "minimize"
+      ]
+    },
+    "palette": {
+      "x": 256,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "theme",
+        "colors"
+      ]
+    },
+    "info": {
+      "x": 320,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "help",
+        "about"
+      ]
+    },
+    "alert_triangle": {
+      "x": 384,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "warning",
+        "warn"
+      ]
+    },
+    "alert_octagon": {
+      "x": 448,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "danger",
+        "error",
+        "stop"
+      ]
+    },
+    "check_circle": {
+      "x": 512,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "success",
+        "ok"
+      ]
+    },
+    "sparkles": {
+      "x": 576,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "magic",
+        "fx",
+        "glow"
+      ]
+    },
+    "copy": {
+      "x": 640,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "duplicate",
+        "clipboard"
+      ]
+    },
+    "home": {
+      "x": 704,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "main",
+        "overview",
+        "hub"
+      ]
+    },
+    "settings": {
+      "x": 768,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "gear",
+        "config",
+        "preferences"
+      ]
+    },
+    "terminal": {
+      "x": 832,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "console",
+        "shell",
+        "cmd"
+      ]
+    },
+    "check": {
+      "x": 896,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "done",
+        "tick"
+      ]
+    },
+    "x": {
+      "x": 960,
+      "y": 0,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          0
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "close",
+        "cancel",
+        "cross"
+      ]
+    },
+    "plus": {
+      "x": 0,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "add",
+        "new"
+      ]
+    },
+    "minus": {
+      "x": 64,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "sub",
+        "remove"
+      ]
+    },
+    "chevron_down": {
+      "x": 128,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "down"
+      ]
+    },
+    "chevron_up": {
+      "x": 192,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "up"
+      ]
+    },
+    "chevron_left": {
+      "x": 256,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "left",
+        "back"
+      ]
+    },
+    "chevron_right": {
+      "x": 320,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "right",
+        "next"
+      ]
+    },
+    "trash": {
+      "x": 384,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "delete",
+        "bin"
+      ]
+    },
+    "save": {
+      "x": 448,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "disk",
+        "export"
+      ]
+    },
+    "folder": {
+      "x": 512,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "dir",
+        "directory"
+      ]
+    },
+    "refresh": {
+      "x": 576,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "reload",
+        "sync"
+      ]
+    },
+    "lock": {
+      "x": 640,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "secure",
+        "locked"
+      ]
+    },
+    "unlock": {
+      "x": 704,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "open_lock",
+        "unlocked"
+      ]
+    },
+    "eye": {
+      "x": 768,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "view",
+        "show",
+        "esp"
+      ]
+    },
+    "eye_off": {
+      "x": 832,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "hide",
+        "hidden"
+      ]
+    },
+    "volume_high": {
+      "x": 896,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "sound",
+        "audio",
+        "speaker"
+      ]
+    },
+    "volume_mute": {
+      "x": 960,
+      "y": 64,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          64
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "mute",
+        "silent"
+      ]
+    },
+    "play": {
+      "x": 0,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "start",
+        "run"
+      ]
+    },
+    "pause": {
+      "x": 64,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "hold"
+      ]
+    },
+    "zap": {
+      "x": 128,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "flash",
+        "fast",
+        "bolt"
+      ]
+    },
+    "sun": {
+      "x": 192,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "light",
+        "day"
+      ]
+    },
+    "moon": {
+      "x": 256,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "dark",
+        "night"
+      ]
+    },
+    "shield": {
+      "x": 320,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "protect",
+        "guard"
+      ]
+    },
+    "shield_alert": {
+      "x": 384,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "security_warn"
+      ]
+    },
+    "shield_check": {
+      "x": 448,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "verified",
+        "safe"
+      ]
+    },
+    "layers": {
+      "x": 512,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "stack"
+      ]
+    },
+    "layers_plus": {
+      "x": 576,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "add_layer"
+      ]
+    },
+    "user": {
+      "x": 640,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "profile",
+        "account",
+        "player"
+      ]
+    },
+    "star": {
+      "x": 704,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "favorite",
+        "rating"
+      ]
+    },
+    "heart": {
+      "x": 768,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "like",
+        "hp"
+      ]
+    },
+    "bell": {
+      "x": 832,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "notify",
+        "toast",
+        "alert"
+      ]
+    },
+    "clock": {
+      "x": 896,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "time",
+        "history"
+      ]
+    },
+    "download": {
+      "x": 960,
+      "y": 128,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          128
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "import",
+        "fetch"
+      ]
+    },
+    "upload": {
+      "x": 0,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "share",
+        "send"
+      ]
+    },
+    "target": {
+      "x": 64,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "aim",
+        "focus"
+      ]
+    },
+    "crosshair": {
+      "x": 128,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "aimbot",
+        "reticle"
+      ]
+    },
+    "globe": {
+      "x": 192,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "web",
+        "lang",
+        "i18n"
+      ]
+    },
+    "key": {
+      "x": 256,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "keybind",
+        "hotkey"
+      ]
+    },
+    "cpu": {
+      "x": 320,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "perf",
+        "fps",
+        "chip"
+      ]
+    },
+    "link": {
+      "x": 384,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "url",
+        "chain"
+      ]
+    },
+    "code": {
+      "x": 448,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "script",
+        "lua"
+      ]
+    },
+    "edit": {
+      "x": 512,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "pencil",
+        "rename"
+      ]
+    },
+    "image": {
+      "x": 576,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "wallpaper",
+        "bg",
+        "photo"
+      ]
+    },
+    "wifi": {
+      "x": 640,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "network",
+        "ping"
+      ]
+    },
+    "bookmark": {
+      "x": 704,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "pin_tab",
+        "saved"
+      ]
+    },
+    "compass": {
+      "x": 768,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "nav",
+        "explore"
+      ]
+    },
+    "power": {
+      "x": 832,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "kill",
+        "shutdown"
+      ]
+    },
+    "maximize": {
+      "x": 896,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "expand",
+        "fullscreen"
+      ]
+    },
+    "menu": {
+      "x": 960,
+      "y": 192,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "hamburger",
+        "bars"
+      ]
+    },
+    "more": {
+      "x": 0,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "ellipsis",
+        "dots"
+      ]
+    },
+    "filter": {
+      "x": 64,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "funnel"
+      ]
+    },
+    "flag": {
+      "x": 128,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "report",
+        "mark"
+      ]
+    },
+    "box": {
+      "x": 192,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "cube",
+        "item",
+        "crate"
+      ]
+    },
+    "tag": {
+      "x": 256,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "label",
+        "badge"
+      ]
+    },
+    "mail": {
+      "x": 320,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "inbox",
+        "message"
+      ]
+    },
+    "calendar": {
+      "x": 384,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "date",
+        "schedule"
+      ]
+    },
+    "pin": {
+      "x": 448,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "location",
+        "map"
+      ]
+    },
+    "trophy": {
+      "x": 512,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "win",
+        "rank"
+      ]
+    },
+    "rocket": {
+      "x": 576,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "boost",
+        "launch"
+      ]
+    },
+    "gamepad": {
+      "x": 640,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "game",
+        "controller"
+      ]
+    },
+    "music": {
+      "x": 704,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "track",
+        "song"
+      ]
+    },
+    "mic": {
+      "x": 768,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "voice"
+      ]
+    },
+    "cloud": {
+      "x": 832,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "remote",
+        "online"
+      ]
+    },
+    "database": {
+      "x": 896,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "storage",
+        "cache"
+      ]
+    },
+    "activity": {
+      "x": 960,
+      "y": 256,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "pulse",
+        "stats"
+      ]
+    },
+    "arrow_up": {
+      "x": 0,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "up_arrow"
+      ]
+    },
+    "arrow_down": {
+      "x": 64,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "down_arrow"
+      ]
+    },
+    "arrow_left": {
+      "x": 128,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "left_arrow"
+      ]
+    },
+    "arrow_right": {
+      "x": 192,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "right_arrow"
+      ]
+    },
+    "checkbox_on": {
+      "x": 256,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "checked"
+      ]
+    },
+    "checkbox_off": {
+      "x": 320,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "unchecked"
+      ]
+    },
+    "radio_on": {
+      "x": 384,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "selected"
+      ]
+    },
+    "toggle_on": {
+      "x": 448,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "switch_on"
+      ]
+    },
+    "toggle_off": {
+      "x": 512,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "switch_off"
+      ]
+    },
+    "file": {
+      "x": 576,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "doc"
+      ]
+    },
+    "file_text": {
+      "x": 640,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "notes",
+        "json"
+      ]
+    },
+    "list": {
+      "x": 704,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "items",
+        "rows"
+      ]
+    },
+    "sidebar": {
+      "x": 768,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "panel_left"
+      ]
+    },
+    "layout": {
+      "x": 832,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "window",
+        "ui"
+      ]
+    },
+    "crown": {
+      "x": 896,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "vip",
+        "premium"
+      ]
+    },
+    "diamond": {
+      "x": 960,
+      "y": 320,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "gem",
+        "rare"
+      ]
+    },
+    "flame": {
+      "x": 0,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "fire",
+        "hot"
+      ]
+    },
+    "ghost": {
+      "x": 64,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "stealth",
+        "invisible"
+      ]
+    },
+    "bot": {
+      "x": 128,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "auto",
+        "ai"
+      ]
+    },
+    "bug": {
+      "x": 192,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "debug",
+        "issue"
+      ]
+    },
+    "sword": {
+      "x": 256,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "combat",
+        "pvp"
+      ]
+    },
+    "skull": {
+      "x": 320,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "dead",
+        "kill_alt"
+      ]
+    },
+    "wrench": {
+      "x": 384,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "tool",
+        "fix"
+      ]
+    },
+    "hammer": {
+      "x": 448,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "build",
+        "craft"
+      ]
+    },
+    "sliders_h": {
+      "x": 512,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "adjust_h"
+      ]
+    },
+    "sliders_v": {
+      "x": 576,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "adjust_v"
+      ]
+    },
+    "eyedropper": {
+      "x": 640,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "colorpicker",
+        "pipette"
+      ]
+    },
+    "hash": {
+      "x": 704,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "number",
+        "id"
+      ]
+    },
+    "gauge": {
+      "x": 768,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "speed",
+        "meter"
+      ]
+    },
+    "compass_alt": {
+      "x": 832,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "direction"
+      ]
+    },
+    "archive": {
+      "x": 896,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "backup",
+        "zip"
+      ]
+    },
+    "circle": {
+      "x": 960,
+      "y": 384,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "dot_outline"
+      ]
+    },
+    "square": {
+      "x": 0,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          0,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "rect"
+      ]
+    },
+    "diamond_outline": {
+      "x": 64,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          64,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "rhombus"
+      ]
+    },
+    "triangle": {
+      "x": 128,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          128,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "delta"
+      ]
+    },
+    "hexagon": {
+      "x": 192,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          192,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "hex"
+      ]
+    },
+    "octagon": {
+      "x": 256,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          256,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "oct"
+      ]
+    },
+    "cross_circle": {
+      "x": 320,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          320,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "x_circle"
+      ]
+    },
+    "plus_circle": {
+      "x": 384,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          384,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "add_circle"
+      ]
+    },
+    "minus_circle": {
+      "x": 448,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          448,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "remove_circle"
+      ]
+    },
+    "help_circle": {
+      "x": 512,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          512,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "question"
+      ]
+    },
+    "external": {
+      "x": 576,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          576,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "open_link"
+      ]
+    },
+    "logout": {
+      "x": 640,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          640,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "exit",
+        "sign_out"
+      ]
+    },
+    "login": {
+      "x": 704,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          704,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "enter",
+        "sign_in"
+      ]
+    },
+    "bar_chart": {
+      "x": 768,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          768,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "analytics",
+        "bars_chart"
+      ]
+    },
+    "pie_chart": {
+      "x": 832,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          832,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "ratio"
+      ]
+    },
+    "trending_up": {
+      "x": 896,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          896,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "growth",
+        "up_trend"
+      ]
+    },
+    "trending_down": {
+      "x": 960,
+      "y": 448,
+      "width": 64,
+      "height": 64,
+      "roblox_1024_rect": {
+        "offset": [
+          960,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      "aliases": [
+        "drop",
+        "down_trend"
+      ]
+    }
+  }
+}
